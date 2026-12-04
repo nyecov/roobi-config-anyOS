@@ -1,19 +1,20 @@
 {
     "script_version": "1",
-    "uuid": "c1fcf90fc85a450e85d1ae35628dece4",
-    "name": "Armbian Linux OpenMediaVault (SATA Boot)",
+    "uuid": "c1fcf90fc85a450e85d1ae35628dece5",
+    "name": "Armbian Trixie minimal (OMV 8 base)",
     "description": {
-        "en": "Official Armbian Linux (Bookworm) from Armbian website. Minimal build with OpenMediaVault preloaded."
+        "en": "Armbian 26.11.3 Debian 13 Trixie, vendor kernel 6.1.172, minimal. Install OMV 8 after first boot: armbian-config --cmd OMV001"
     },
     "img": "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/pic/armbian.svg",
-    "version": "Check Armbian Website",
+    "version": "26.11.3",
     "author": "Armbian",
-    "date": "Check Armbian Website",
+    "date": "2026-12-04",
     "download": [
         {
             "file_name": "before.sh",
-            "size": 1405,
+            "size": 1119,
             "urls": [
+                "https://gate.radxa.com/palmshell/RoobiOS/releases/download/itx-uboot-spi-flash/before.sh",
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/before.sh"
             ],
             "md5": "a2cb632b124ef2aa6e3fbcd3d7e69bea",
@@ -21,8 +22,9 @@
         },
         {
             "file_name": "fast_flash_spi.py",
-            "size": 857,
+            "size": 894,
             "urls": [
+                "https://gate.radxa.com/palmshell/RoobiOS/releases/download/itx-uboot-spi-flash/fast_flash_spi.py",
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/fast_flash_spi.py"
             ],
             "md5": "b97911355af3f6e4344ba44a86ed0af7",
@@ -32,6 +34,7 @@
             "file_name": "spi_image.xz",
             "size": 548988,
             "urls": [
+                "https://gate.radxa.com/palmshell/RoobiOS/releases/download/itx-uboot-spi-flash/spi_image.xz",
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/spi_image.xz"
             ],
             "md5": "f232b01a57d0bb5eea1b25bd47bb7d78",
@@ -41,6 +44,7 @@
             "file_name": "u-boot-rknext_2017.09-27-44733d4_arm64.deb",
             "size": 2465712,
             "urls": [
+                "https://gate.radxa.com/palmshell/RoobiOS/releases/download/itx-uboot-spi-flash/u-boot-rknext_2017.09-27-44733d4_arm64.deb",
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/u-boot-rknext_2017.09-27-44733d4_arm64.deb"
             ],
             "md5": "fbc5a351bd137b0799edd459ffc84c8f",
@@ -50,34 +54,27 @@
             "file_name": "u-boot-rock-5-itx_2017.09-27-e7f57d7_all.deb",
             "size": 1116,
             "urls": [
+                "https://gate.radxa.com/palmshell/RoobiOS/releases/download/itx-uboot-spi-flash/u-boot-rock-5-itx_2017.09-27-e7f57d7_all.deb",
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/u-boot-rock-5-itx_2017.09-27-e7f57d7_all.deb"
             ],
             "md5": "dc0ebe53c7851a0c01182ffc54983871",
             "sig": "c0p/bayGjVxdKkekaw9hYmqGHh0vNHQXFhpd8ju8As+EUIWERBDVLyYXMACGprSr3itCUhmHNqgghwv4lGv+VqZbCQOkv3JBx3fwYo4SIkc5SInRRm6UrjS+nJfJw2hUJrRoAfbCX7ALHAlnqWQRS7SAnVEFm1PIwFXM1wKnsxTRiLUE5h+xCvKItfrPcT4SLd323Qg82GNLE/gl0EGPeoDPRg6a/KYJgHWCxh9kfdBvW9+RcAhZatquSCclKLSoO66zp6CqqA4gbO4gQBkNjizg6Xj9gbE5Q/aw0BJgfzTS1miife1UCunQbox/KqJPo4Mh6+RFHpjXykFe6ItzNw=="
         },
         {
-            "file_name": "setup_boot_order.sh",
-            "size": 1176,
+            "file_name": "Armbian_26.11.3_Rock-5-itx_trixie_vendor_6.1.172_minimal.img.xz",
+            "size": 347657052,
             "urls": [
-                "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/setup_boot_order.sh"
+                "https://dl.armbian.com/rock-5-itx/archive/Armbian_26.11.3_Rock-5-itx_trixie_vendor_6.1.172_minimal.img.xz",
+                "https://github.com/nyecov/roobi-config-anyOS/releases/download/v1.3.0/Armbian_26.11.3_Rock-5-itx_trixie_vendor_6.1.172_minimal.img.xz"
             ],
-            "md5": "7baee6e5f65290392d809442284f24e0",
-            "sig": "gGrygbWLmmgrU6INyMrUlcgBYqc5aCLqtuc0cyOkpyuwl7WNg2aPKqV86bl/ziPkESF8MCxBSkoftrmAQhKUAGrgNOUeylRNFSfoNJoqFB5HeTiYclhS7VoALvodNU2p6GhbQGldrtTb5mhVgwg8+Qe/QYokoUGF4UxsxVkptl0vcwpET8xSPKuW7U0lztU/b+C4wBZhShHXgX9ZbUBusGkjI6ha+rbhddaCrsEMRiriSAeTqufms6Xr1G4Pe/k1I95jezsWnV7NdN0UrKs8jo+/xmIMxtxi95eHafuXLZ5qwFxjabC59hMOOOqkI3I3kcMX+Ia/ibNspehnJAhLcw=="
-        },
-        {
-            "file_name": "Armbian_Rock-5-itx_OMV.img.xz",
-            "size": 351570188,
-            "urls": [
-                "https://dl.armbian.com/rock-5-itx/Bookworm_vendor_minimal-omv"
-            ],
-            "md5": "a45e600413ea8cbeab68d58b2cf32aae"
+            "md5": "d3e4123bab40635e1862736b145bbcc7"
         }
     ],
     "scripts": [
         {
             "type": "auto",
             "text": "start",
-            "size": 2134900736
+            "size": 2034237440
         }
     ]
 }

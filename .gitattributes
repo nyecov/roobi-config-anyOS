@@ -1,0 +1,3 @@
+# Keep Roobi assets byte-exact: their md5 and Radxa signatures cover the raw bytes.
+customList/assets/** -text
+radxa_defaults/** -text

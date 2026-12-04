@@ -22,11 +22,13 @@ I own a **Radxa Rock 5 ITX (16GB RAM) v1.11 model**. The primary purpose of this
     https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/list.json
     ```
 4.  The custom OS entries will now appear in your installation list.
-    > **Target OS Details**: This configuration installs **Armbian Linux OpenMediaVault included**.
-    > *   **Source URL**: [https://dl.armbian.com/rock-5-itx/Bookworm_vendor_minimal-omv](https://dl.armbian.com/rock-5-itx/Bookworm_vendor_minimal-omv)
-    > *   **Found On**: [https://www.armbian.com/radxa-rock-5-itx/](https://www.armbian.com/radxa-rock-5-itx/)
+    > **Entries**:
+    > *   **Armbian Trixie minimal (OMV 8 base)**: Armbian 26.11.3, Debian 13, vendor kernel 6.1.172, pinned by filename and md5. After first boot install OpenMediaVault 8 with `armbian-config --cmd OMV001`.
+    > *   **Armbian OMV (Time Capsule)**: Armbian 25.11.1 Bookworm with OMV 7 preloaded, from this repo's v1.2.1 GitHub Release.
     >
-    > *Note: A second entry ("Armbian OMV Time Capsule") is also included, which pulls from a static GitHub Release backup in case the official servers are down.*
+    > Armbian no longer builds the Bookworm OMV image (`Bookworm_vendor_minimal-omv` returns 404 since late 2026), so the old live entry and its "SATA Boot" twin were removed.
+
+> **Byte-exact assets**: `before.sh`, `fast_flash_spi.py`, `spi_image.xz` and the U-Boot debs are Radxa's original files. Their md5 and Radxa signatures only match the exact bytes, so `.gitattributes` stops git from changing line endings. Do not edit them; each entry lists Radxa's URL first and this repo as a mirror.
 
 ## Hardware Guides
 *   **[Changing Boot Order](BOOT_ORDER.md)**: How to prioritize NVMe, SD, or USB boot without reflashing the loader.

@@ -12,26 +12,29 @@
     "download": [
         {
             "file_name": "before.sh",
-            "size": 1405,
+            "size": 1119,
             "urls": [
+                "https://gate.radxa.com/palmshell/RoobiOS/releases/download/itx-uboot-spi-flash/before.sh",
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/before.sh"
             ],
-            "md5": "84b5707f1d4c43b8cf49224da95cbefb",
+            "md5": "a2cb632b124ef2aa6e3fbcd3d7e69bea",
             "sig": "Dhxalf0igo2sOYj0exBeuxBITTckYGpHr8EoGyhDhxV/3Irng68QfDkFT8Fr5CC2j0+yU+OZQa+qHKMQodT2HFN0LTUbtjPXXU/SlbCqia8Jqolif10JOAHDeXZ4PTMTxsBLpYJKVaqzmoJdEOGBwFirlcS1xcJuBdQdg+1kPtEvAkI5KV0bn0TxpvalqjQj4lKxQNNPpBb30TFJi/umXOy+FWtHzOmvAFndeaWgg6m3MNiFdWJfLnyeNsxMaWemSfcMdvd5yNSolDfcXwA/4GTj+1tTugPKpGRgwxO0mzJXlQBt77xgBQn5lNG1s/ZSVQG+NSWGp4/1AmTHXpvYGA=="
         },
         {
             "file_name": "fast_flash_spi.py",
-            "size": 857,
+            "size": 894,
             "urls": [
+                "https://gate.radxa.com/palmshell/RoobiOS/releases/download/itx-uboot-spi-flash/fast_flash_spi.py",
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/fast_flash_spi.py"
             ],
-            "md5": "98e5c2bac2fa645eb3cc6b63279c446e",
+            "md5": "b97911355af3f6e4344ba44a86ed0af7",
             "sig": "NEBPMpuM7R5fAvyyFeluVwdK6PYs9Sz0X5SZmZ+Bc6lxtJS4W+yw9QNOvRByHcuhOgLhq4tVRBSvUOpxj/r5lUKTqOBndWpAOhPQS3qHo5UME7/q54h1g0iGZzuk92n05AriaYSWsjaMnSXQwlHyOs6KiktVjjcXeTTKrDch5u1alM2pheMgyKOdGc5geQItAirKHMn1KT8YXy69DFS1HeXbhItpMFpwddd8mabPkaP/iJeJt8seochKqrgq0fGYbeQ2RejbuScs2lNxCdqKgOgocfMJtnt7hPxHTRTAxoGsoQ1dOc88Eh1vO+hSBi+VT6/9Zhd49jnUWD9n9raDxQ=="
         },
         {
             "file_name": "spi_image.xz",
             "size": 548988,
             "urls": [
+                "https://gate.radxa.com/palmshell/RoobiOS/releases/download/itx-uboot-spi-flash/spi_image.xz",
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/spi_image.xz"
             ],
             "md5": "f232b01a57d0bb5eea1b25bd47bb7d78",
@@ -41,6 +44,7 @@
             "file_name": "u-boot-rknext_2017.09-27-44733d4_arm64.deb",
             "size": 2465712,
             "urls": [
+                "https://gate.radxa.com/palmshell/RoobiOS/releases/download/itx-uboot-spi-flash/u-boot-rknext_2017.09-27-44733d4_arm64.deb",
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/u-boot-rknext_2017.09-27-44733d4_arm64.deb"
             ],
             "md5": "fbc5a351bd137b0799edd459ffc84c8f",
@@ -50,6 +54,7 @@
             "file_name": "u-boot-rock-5-itx_2017.09-27-e7f57d7_all.deb",
             "size": 1116,
             "urls": [
+                "https://gate.radxa.com/palmshell/RoobiOS/releases/download/itx-uboot-spi-flash/u-boot-rock-5-itx_2017.09-27-e7f57d7_all.deb",
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/u-boot-rock-5-itx_2017.09-27-e7f57d7_all.deb"
             ],
             "md5": "dc0ebe53c7851a0c01182ffc54983871",
