@@ -56,7 +56,7 @@ An earlier version ran `setup_boot_order.sh` from `before.sh`. It was removed be
 If you want to script it, do it once from the installed OS, after you confirm where the environment really lives (for example with the U-Boot console's `env info`, or Radxa's own `fw_env.config`). Otherwise use the U-Boot console method above.
 
 ## How to Revert
-To revert the boot order to the factory default, simply **Reinstall the OS** using the standard "Armbian Linux OpenMediaVault included" option (the one *without* "(SATA Boot)" in the name).
+To revert the boot order to the factory default, simply **Reinstall the OS** with any Roobi entry from this list.
 This works because the installation process completely rewrites the 16MB SPI Flash, wiping your custom environment settings.
 
 ## Notes
