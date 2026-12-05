@@ -1,12 +1,11 @@
 # Signing Guide
 
-This repository uses signatures to ensure the authenticity and integrity of download assets (like the bootloader scripts). Roobi verifies these signatures before executing any downloaded code.
+Roobi entries can carry a `sig` (RSA signature) next to each file's `md5`. Radxa's own entries sign their helper scripts but not the OS images. Whether Roobi checks `sig`, and which public key it trusts, is not documented and has not been tested on the board.
 
-## 1. Why is this required?
+## 1. When is this needed?
 
-When you fork this repository or add your own custom assets (like `setup_boot_order.sh`), the original signatures (signed by the original author) become invalid for your modified files. 
-
-Since you do not have the original private key, you must **Re-sign all assets** with your own key and configure Roobi to trust it.
+- **Radxa's helper files** (`before.sh`, `fast_flash_spi.py`, `spi_image.xz` and the two U-Boot debs) are byte-identical copies of Radxa's originals and keep Radxa's signatures. Never edit or re-sign them; `tools/update_signatures.py` skips them.
+- **Files you author** (for example `customList/assets/omv8/after.sh`) have no Radxa signature. They ship without a `sig`. If Roobi turns out to require one, sign them with your own key as below and configure Roobi to trust that key.
 
 ## 2. Automated Signing (Recommended)
 
@@ -18,7 +17,7 @@ Run the update tool:
 ./tools/update_signatures.py
 ```
 - If `private.pem` is missing, it will generate a new RSA-2048 keypair for you.
-- It will scan all JSON files and re-calculate the MD5, Size, and Signature for every asset.
+- It will scan all JSON files and re-calculate the MD5, Size, and Signature for every local asset except Radxa's helper files.
 - It will verify that `private.pem` is added to `.gitignore`.
 - **Output**: It will display your **Public Key** at the end.
 

@@ -47,19 +47,16 @@ This is the safest method as it interacts directly with the bootloader.
     boot
     ```
 
-## Method 3: Automated Script (During OS Install)
+## Method 3: From the installed OS (removed from the installer)
+An earlier version ran `setup_boot_order.sh` from `before.sh`. It was removed because:
+- Editing `before.sh` broke its Radxa signature and md5, so Roobi could not verify it.
+- The call never ran anyway: `before.sh` only sets `return_value` on failure, so `[ $return_value -eq 0 ]` errors and counts as false.
+- It wrote the U-Boot environment at a guessed SPI offset (`0x7C0000`). A wrong offset can overwrite part of the bootloader.
 
-This repository now includes a script `setup_boot_order.sh` that is called by the OS installer (`before.sh`).
-It attempts to set the boot order to `scsi0 nvme0 mmc1 usb0` automatically (Prioritizing SATA).
-- Requires `u-boot-tools`.
-- Uses a default environment offset `0x7C0000` (common for Rockchip SPI).
-- Located in `customList/assets/linux/`.
-
-> **Important**: This script must be **signed**. 
-> If you modify it, you must re-generate the signature. See **[Signing Guide](SIGNING.md)** for instructions.
+If you want to script it, do it once from the installed OS, after you confirm where the environment really lives (for example with the U-Boot console's `env info`, or Radxa's own `fw_env.config`). Otherwise use the U-Boot console method above.
 
 ## How to Revert
-To revert the boot order to the factory default, simply **Reinstall the OS** using the standard "Armbian Linux OpenMediaVault included" option (the one *without* "(SATA Boot)" in the name).
+To revert the boot order to the factory default, simply **Reinstall the OS** with any Roobi entry from this list.
 This works because the installation process completely rewrites the 16MB SPI Flash, wiping your custom environment settings.
 
 ## Notes

@@ -1,17 +1,22 @@
 [
     {
-        "uuid": "c1fcf90fc85a450e85d1ae35628dece2",
-        "name": "Armbian Linux OpenMediaVault included",
-        "url": "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/Armbian_Rock-5-itx_OMV.json"
+        "uuid": "c1fcf90fc85a450e85d1ae35628dece5",
+        "name": "Armbian Debian 13 Trixie minimal",
+        "url": "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/Armbian_Rock-5-itx_Trixie.json"
+    },
+    {
+        "uuid": "c1fcf90fc85a450e85d1ae35628dece6",
+        "name": "Armbian Ubuntu 26.04 minimal",
+        "url": "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/Armbian_Rock-5-itx_Resolute.json"
+    },
+    {
+        "uuid": "c1fcf90fc85a450e85d1ae35628dece7",
+        "name": "Armbian Trixie + OMV 8 (installs on first boot)",
+        "url": "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/Armbian_Rock-5-itx_Trixie_OMV8.json"
     },
     {
         "uuid": "c1fcf90fc85a450e85d1ae35628dece3",
-        "name": "Armbian OMV (Time Capsule)",
+        "name": "Armbian OMV 7 preinstalled (Bookworm, Time Capsule)",
         "url": "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/Armbian_Rock-5-itx_OMV_Archive.json"
-    },
-    {
-        "uuid": "c1fcf90fc85a450e85d1ae35628dece4",
-        "name": "Armbian OpenMediaVault (SATA Boot)",
-        "url": "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/Armbian_Rock-5-itx_OMV_SATA.json"
     }
 ]

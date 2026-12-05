@@ -1,9 +1,9 @@
 {
     "script_version": "1",
     "uuid": "c1fcf90fc85a450e85d1ae35628dece3",
-    "name": "Armbian OMV (Time Capsule)",
+    "name": "Armbian OMV 7 preinstalled (Bookworm, Time Capsule)",
     "description": {
-        "en": "Archived version hosted on GitHub Releases. Use this if the official link fails."
+        "en": "Armbian 25.11.1, Debian 12 Bookworm, vendor kernel 6.1.115, minimal image with OpenMediaVault 7 preinstalled. Pinned copy in this repo's v1.2.1 GitHub release; it never changes. Armbian no longer builds this image. Web UI login: admin / openmediavault."
     },
     "img": "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/pic/armbian.svg",
     "version": "25.11.1",
@@ -12,20 +12,20 @@
     "download": [
         {
             "file_name": "before.sh",
-            "size": 1405,
+            "size": 1119,
             "urls": [
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/before.sh"
             ],
-            "md5": "84b5707f1d4c43b8cf49224da95cbefb",
+            "md5": "a2cb632b124ef2aa6e3fbcd3d7e69bea",
             "sig": "Dhxalf0igo2sOYj0exBeuxBITTckYGpHr8EoGyhDhxV/3Irng68QfDkFT8Fr5CC2j0+yU+OZQa+qHKMQodT2HFN0LTUbtjPXXU/SlbCqia8Jqolif10JOAHDeXZ4PTMTxsBLpYJKVaqzmoJdEOGBwFirlcS1xcJuBdQdg+1kPtEvAkI5KV0bn0TxpvalqjQj4lKxQNNPpBb30TFJi/umXOy+FWtHzOmvAFndeaWgg6m3MNiFdWJfLnyeNsxMaWemSfcMdvd5yNSolDfcXwA/4GTj+1tTugPKpGRgwxO0mzJXlQBt77xgBQn5lNG1s/ZSVQG+NSWGp4/1AmTHXpvYGA=="
         },
         {
             "file_name": "fast_flash_spi.py",
-            "size": 857,
+            "size": 894,
             "urls": [
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/fast_flash_spi.py"
             ],
-            "md5": "98e5c2bac2fa645eb3cc6b63279c446e",
+            "md5": "b97911355af3f6e4344ba44a86ed0af7",
             "sig": "NEBPMpuM7R5fAvyyFeluVwdK6PYs9Sz0X5SZmZ+Bc6lxtJS4W+yw9QNOvRByHcuhOgLhq4tVRBSvUOpxj/r5lUKTqOBndWpAOhPQS3qHo5UME7/q54h1g0iGZzuk92n05AriaYSWsjaMnSXQwlHyOs6KiktVjjcXeTTKrDch5u1alM2pheMgyKOdGc5geQItAirKHMn1KT8YXy69DFS1HeXbhItpMFpwddd8mabPkaP/iJeJt8seochKqrgq0fGYbeQ2RejbuScs2lNxCdqKgOgocfMJtnt7hPxHTRTAxoGsoQ1dOc88Eh1vO+hSBi+VT6/9Zhd49jnUWD9n9raDxQ=="
         },
         {

@@ -22,17 +22,39 @@ I own a **Radxa Rock 5 ITX (16GB RAM) v1.11 model**. The primary purpose of this
     https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/list.json
     ```
 4.  The custom OS entries will now appear in your installation list.
-    > **Target OS Details**: This configuration installs **Armbian Linux OpenMediaVault included**.
-    > *   **Source URL**: [https://dl.armbian.com/rock-5-itx/Bookworm_vendor_minimal-omv](https://dl.armbian.com/rock-5-itx/Bookworm_vendor_minimal-omv)
-    > *   **Found On**: [https://www.armbian.com/radxa-rock-5-itx/](https://www.armbian.com/radxa-rock-5-itx/)
+    > **Entries** (all Armbian, vendor kernel 6.1, minimal images):
+    > *   **Armbian Debian 13 Trixie minimal**: the newest Armbian Trixie build.
+    > *   **Armbian Ubuntu 26.04 minimal**: the newest Armbian Ubuntu 26.04 (Resolute) build.
+    > *   **Armbian Trixie + OMV 8 (installs on first boot)**: the Trixie image plus an `after.sh` that queues the [omv-extras OpenMediaVault 8 installer](https://wiki.omv-extras.org/doku.php?id=omv8:armbian_trixie_install) for the first boot. Needs wired internet; takes up to 30 minutes and reboots twice. Log: `/var/log/roobi-omv8-install.log`. Experimental: not yet tested on the board.
+    > *   **Armbian OMV 7 preinstalled (Bookworm, Time Capsule)**: Armbian 25.11.1 Bookworm with OMV 7 preinstalled, pinned in this repo's v1.2.1 GitHub Release. Never changes.
+    > *   **Armbian OMV preinstalled** appears only if Armbian publishes an OMV image for the Rock 5 ITX again (OMV 8 needs Trixie; Armbian's last OMV image was 25.11.1 Bookworm).
     >
-    > *Note: A second entry ("Armbian OMV Time Capsule") is also included, which pulls from a static GitHub Release backup in case the official servers are down.*
+    > Versions, sizes and checksums come from `tools/update_images.py` (see [Updating to the newest Armbian builds](#updating-to-the-newest-armbian-builds)).
+
+> **Byte-exact assets**: `before.sh`, `fast_flash_spi.py`, `spi_image.xz` and the U-Boot debs are Radxa's original files (pinned in `tools/radxa_helpers.json`). Their md5 and Radxa signatures only match the exact bytes, so `.gitattributes` stops git from changing line endings. Do not edit them.
+
+> **One URL per file**: Roobi treats several `urls` on one download item as chunks of a single file and joins them, so never add a second "mirror" URL. It breaks the size and md5 check.
 
 ## Hardware Guides
 *   **[Changing Boot Order](BOOT_ORDER.md)**: How to prioritize NVMe, SD, or USB boot without reflashing the loader.
 
 ## Repository Maintenance
-*   **[Signing Guide](SIGNING.md)**: How to sign your custom assets (required if you fork this repo).
+*   **[Signing Guide](SIGNING.md)**: How to sign assets you author.
+
+### Updating to the newest Armbian builds
+Roobi needs the exact size and md5 of every file and the unpacked size of the image, so an entry cannot simply point at Armbian's "latest" link. Run the updater by hand instead (Python 3.8+, no extra packages):
+
+```bash
+python3 tools/update_images.py --dry-run   # show what changed upstream, touch nothing
+python3 tools/update_images.py             # rewrite the entries that changed
+python3 tools/update_images.py --upload    # also copy new images to a GitHub release (needs gh, signed in)
+```
+
+For each entry it follows Armbian's download link for the Rock 5 ITX (`Trixie_vendor_minimal`, `Resolute_vendor_minimal`, `Trixie_vendor_minimal-omv`, `Bookworm_vendor_minimal-omv`). If the build changed, it downloads the image once, checks it against Armbian's sha256, and writes the file name, URL, size, md5, unpacked size, version and date into the entry and `customList/list.json`. Entries already on the newest build are left alone and nothing is downloaded. Then review the diff, commit and push to `main`; Roobi reads the new catalog the next time it loads the list.
+
+Armbian's archive keeps only the newest build, so an entry that points at it breaks when Armbian publishes the next one. `--upload` keeps a copy in this repo's release `armbian-<version>` (downloads go to `images/`, which git ignores), and the entry then points at that copy. Without it, the script says which entries still depend on Armbian's archive.
+
+Other options: `--only trixie,resolute,trixie-omv8,omv` limits the run, `--force` downloads and re-measures anyway, `--download-dir DIR` keeps the downloaded images. Tests: `python3 -m unittest discover -s tools/tests`.
 
 ## Documentation
 For detailed guides on how this repository works, how to build custom assets, and troubleshooting, please visit the **[Project Wiki](https://github.com/nyecov/roobi-config-anyOS/wiki)**.

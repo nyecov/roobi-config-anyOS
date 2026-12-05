@@ -12,6 +12,9 @@ DATA_DIR = "customList"
 ASSETS_DIR = "customList/assets"
 KEY_FILE = "private.pem"
 PUB_FILE = "public.pem"
+# Radxa's signed helpers must keep Radxa's own size, md5 and sig: never re-sign them.
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "radxa_helpers.json")) as _f:
+    RADXA_FILES = {h["file_name"] for h in json.load(_f)["helpers"]}
 
 def run_cmd(cmd):
     return subprocess.check_output(cmd, shell=True)
@@ -60,6 +63,9 @@ def process_json(json_path):
         for item in data["download"]:
             fname = item.get("file_name")
             if not fname:
+                continue
+            if fname in RADXA_FILES:
+                print(f"  [SKIP] {fname} is Radxa's signed original. Keeping its signature.")
                 continue
             
             # Find the file locally

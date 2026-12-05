@@ -1,18 +1,18 @@
 {
     "script_version": "1",
-    "uuid": "c1fcf90fc85a450e85d1ae35628dece2",
-    "name": "Armbian Linux OpenMediaVault included",
+    "uuid": "c1fcf90fc85a450e85d1ae35628dece5",
+    "name": "Armbian Debian 13 Trixie minimal",
     "description": {
-        "en": "Official Armbian Linux (Bookworm) from Armbian website. Minimal build with OpenMediaVault preloaded."
+        "en": "Armbian 26.11.3, Debian 13 Trixie, vendor kernel 6.1.172, minimal image. To add OpenMediaVault 8, pick the 'Trixie + OMV 8' entry instead, or follow the omv-extras guide after first boot."
     },
     "img": "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/pic/armbian.svg",
-    "version": "Check Armbian Website",
+    "version": "26.11.3",
     "author": "Armbian",
-    "date": "Check Armbian Website",
+    "date": "2026-11-25",
     "download": [
         {
             "file_name": "before.sh",
-            "size": 1405,
+            "size": 1119,
             "urls": [
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/before.sh"
             ],
@@ -21,7 +21,7 @@
         },
         {
             "file_name": "fast_flash_spi.py",
-            "size": 857,
+            "size": 894,
             "urls": [
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/fast_flash_spi.py"
             ],
@@ -56,19 +56,19 @@
             "sig": "c0p/bayGjVxdKkekaw9hYmqGHh0vNHQXFhpd8ju8As+EUIWERBDVLyYXMACGprSr3itCUhmHNqgghwv4lGv+VqZbCQOkv3JBx3fwYo4SIkc5SInRRm6UrjS+nJfJw2hUJrRoAfbCX7ALHAlnqWQRS7SAnVEFm1PIwFXM1wKnsxTRiLUE5h+xCvKItfrPcT4SLd323Qg82GNLE/gl0EGPeoDPRg6a/KYJgHWCxh9kfdBvW9+RcAhZatquSCclKLSoO66zp6CqqA4gbO4gQBkNjizg6Xj9gbE5Q/aw0BJgfzTS1miife1UCunQbox/KqJPo4Mh6+RFHpjXykFe6ItzNw=="
         },
         {
-            "file_name": "Armbian_Rock-5-itx_OMV.img.xz",
-            "size": 351570188,
+            "file_name": "Armbian_26.11.3_Rock-5-itx_trixie_vendor_6.1.172_minimal.img.xz",
+            "size": 347657052,
             "urls": [
-                "https://dl.armbian.com/rock-5-itx/Bookworm_vendor_minimal-omv"
+                "https://dl.armbian.com/rock-5-itx/archive/Armbian_26.11.3_Rock-5-itx_trixie_vendor_6.1.172_minimal.img.xz"
             ],
-            "md5": "a45e600413ea8cbeab68d58b2cf32aae"
+            "md5": "d3e4123bab40635e1862736b145bbcc7"
         }
     ],
     "scripts": [
         {
             "type": "auto",
             "text": "start",
-            "size": 2134900736
+            "size": 2034237440
         }
     ]
 }

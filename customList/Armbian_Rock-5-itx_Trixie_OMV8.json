@@ -1,18 +1,18 @@
 {
     "script_version": "1",
-    "uuid": "c1fcf90fc85a450e85d1ae35628dece4",
-    "name": "Armbian Linux OpenMediaVault (SATA Boot)",
+    "uuid": "c1fcf90fc85a450e85d1ae35628dece7",
+    "name": "Armbian Trixie + OMV 8 (installs on first boot)",
     "description": {
-        "en": "Official Armbian Linux (Bookworm) from Armbian website. Minimal build with OpenMediaVault preloaded."
+        "en": "Armbian 26.11.3, Debian 13 Trixie, vendor kernel 6.1.172, minimal image. after.sh queues the omv-extras OpenMediaVault 8 installer for the first boot. Needs wired internet. Takes up to 30 minutes and reboots twice; progress is in /var/log/roobi-omv8-install.log. Web UI login: admin / openmediavault."
     },
     "img": "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/pic/armbian.svg",
-    "version": "Check Armbian Website",
+    "version": "26.11.3",
     "author": "Armbian",
-    "date": "Check Armbian Website",
+    "date": "2026-11-25",
     "download": [
         {
             "file_name": "before.sh",
-            "size": 1405,
+            "size": 1119,
             "urls": [
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/before.sh"
             ],
@@ -21,7 +21,7 @@
         },
         {
             "file_name": "fast_flash_spi.py",
-            "size": 857,
+            "size": 894,
             "urls": [
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/fast_flash_spi.py"
             ],
@@ -56,28 +56,27 @@
             "sig": "c0p/bayGjVxdKkekaw9hYmqGHh0vNHQXFhpd8ju8As+EUIWERBDVLyYXMACGprSr3itCUhmHNqgghwv4lGv+VqZbCQOkv3JBx3fwYo4SIkc5SInRRm6UrjS+nJfJw2hUJrRoAfbCX7ALHAlnqWQRS7SAnVEFm1PIwFXM1wKnsxTRiLUE5h+xCvKItfrPcT4SLd323Qg82GNLE/gl0EGPeoDPRg6a/KYJgHWCxh9kfdBvW9+RcAhZatquSCclKLSoO66zp6CqqA4gbO4gQBkNjizg6Xj9gbE5Q/aw0BJgfzTS1miife1UCunQbox/KqJPo4Mh6+RFHpjXykFe6ItzNw=="
         },
         {
-            "file_name": "setup_boot_order.sh",
-            "size": 1176,
+            "file_name": "after.sh",
+            "size": 4417,
             "urls": [
-                "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/setup_boot_order.sh"
+                "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/omv8/after.sh"
             ],
-            "md5": "7baee6e5f65290392d809442284f24e0",
-            "sig": "gGrygbWLmmgrU6INyMrUlcgBYqc5aCLqtuc0cyOkpyuwl7WNg2aPKqV86bl/ziPkESF8MCxBSkoftrmAQhKUAGrgNOUeylRNFSfoNJoqFB5HeTiYclhS7VoALvodNU2p6GhbQGldrtTb5mhVgwg8+Qe/QYokoUGF4UxsxVkptl0vcwpET8xSPKuW7U0lztU/b+C4wBZhShHXgX9ZbUBusGkjI6ha+rbhddaCrsEMRiriSAeTqufms6Xr1G4Pe/k1I95jezsWnV7NdN0UrKs8jo+/xmIMxtxi95eHafuXLZ5qwFxjabC59hMOOOqkI3I3kcMX+Ia/ibNspehnJAhLcw=="
+            "md5": "022067e0eee0ebb07ab9ad434440b426"
         },
         {
-            "file_name": "Armbian_Rock-5-itx_OMV.img.xz",
-            "size": 351570188,
+            "file_name": "Armbian_26.11.3_Rock-5-itx_trixie_vendor_6.1.172_minimal.img.xz",
+            "size": 347657052,
             "urls": [
-                "https://dl.armbian.com/rock-5-itx/Bookworm_vendor_minimal-omv"
+                "https://dl.armbian.com/rock-5-itx/archive/Armbian_26.11.3_Rock-5-itx_trixie_vendor_6.1.172_minimal.img.xz"
             ],
-            "md5": "a45e600413ea8cbeab68d58b2cf32aae"
+            "md5": "d3e4123bab40635e1862736b145bbcc7"
         }
     ],
     "scripts": [
         {
             "type": "auto",
             "text": "start",
-            "size": 2134900736
+            "size": 2034237440
         }
     ]
 }
