@@ -1,20 +1,19 @@
 {
     "script_version": "1",
     "uuid": "c1fcf90fc85a450e85d1ae35628dece5",
-    "name": "Armbian Trixie minimal (OMV 8 base)",
+    "name": "Armbian Debian 13 Trixie minimal",
     "description": {
-        "en": "Armbian 26.11.3 Debian 13 Trixie, vendor kernel 6.1.172, minimal. Install OMV 8 after first boot: armbian-config --cmd OMV001"
+        "en": "Armbian 26.11.3, Debian 13 Trixie, vendor kernel 6.1.172, minimal image. To add OpenMediaVault 8, pick the 'Trixie + OMV 8' entry instead, or follow the omv-extras guide after first boot."
     },
     "img": "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/pic/armbian.svg",
     "version": "26.11.3",
     "author": "Armbian",
-    "date": "2026-12-04",
+    "date": "2026-11-25",
     "download": [
         {
             "file_name": "before.sh",
             "size": 1119,
             "urls": [
-                "https://gate.radxa.com/palmshell/RoobiOS/releases/download/itx-uboot-spi-flash/before.sh",
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/before.sh"
             ],
             "md5": "a2cb632b124ef2aa6e3fbcd3d7e69bea",
@@ -24,7 +23,6 @@
             "file_name": "fast_flash_spi.py",
             "size": 894,
             "urls": [
-                "https://gate.radxa.com/palmshell/RoobiOS/releases/download/itx-uboot-spi-flash/fast_flash_spi.py",
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/fast_flash_spi.py"
             ],
             "md5": "b97911355af3f6e4344ba44a86ed0af7",
@@ -34,7 +32,6 @@
             "file_name": "spi_image.xz",
             "size": 548988,
             "urls": [
-                "https://gate.radxa.com/palmshell/RoobiOS/releases/download/itx-uboot-spi-flash/spi_image.xz",
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/spi_image.xz"
             ],
             "md5": "f232b01a57d0bb5eea1b25bd47bb7d78",
@@ -44,7 +41,6 @@
             "file_name": "u-boot-rknext_2017.09-27-44733d4_arm64.deb",
             "size": 2465712,
             "urls": [
-                "https://gate.radxa.com/palmshell/RoobiOS/releases/download/itx-uboot-spi-flash/u-boot-rknext_2017.09-27-44733d4_arm64.deb",
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/u-boot-rknext_2017.09-27-44733d4_arm64.deb"
             ],
             "md5": "fbc5a351bd137b0799edd459ffc84c8f",
@@ -54,7 +50,6 @@
             "file_name": "u-boot-rock-5-itx_2017.09-27-e7f57d7_all.deb",
             "size": 1116,
             "urls": [
-                "https://gate.radxa.com/palmshell/RoobiOS/releases/download/itx-uboot-spi-flash/u-boot-rock-5-itx_2017.09-27-e7f57d7_all.deb",
                 "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/assets/linux/u-boot-rock-5-itx_2017.09-27-e7f57d7_all.deb"
             ],
             "md5": "dc0ebe53c7851a0c01182ffc54983871",
@@ -64,8 +59,7 @@
             "file_name": "Armbian_26.11.3_Rock-5-itx_trixie_vendor_6.1.172_minimal.img.xz",
             "size": 347657052,
             "urls": [
-                "https://dl.armbian.com/rock-5-itx/archive/Armbian_26.11.3_Rock-5-itx_trixie_vendor_6.1.172_minimal.img.xz",
-                "https://github.com/nyecov/roobi-config-anyOS/releases/download/v1.3.0/Armbian_26.11.3_Rock-5-itx_trixie_vendor_6.1.172_minimal.img.xz"
+                "https://dl.armbian.com/rock-5-itx/archive/Armbian_26.11.3_Rock-5-itx_trixie_vendor_6.1.172_minimal.img.xz"
             ],
             "md5": "d3e4123bab40635e1862736b145bbcc7"
         }
