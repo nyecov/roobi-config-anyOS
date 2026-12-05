@@ -1,0 +1,26 @@
+{
+    "_comment": "Real answers from dl.armbian.com on 2026-12-05. redirects: Location header of a HEAD request to each link. sha: body of <link>.sha.",
+    "redirects": {
+        "https://dl.armbian.com/rock-5-itx/Trixie_vendor_minimal": "https://armbian.chi.auroradev.org/dl/rock-5-itx/archive/Armbian_26.11.3_Rock-5-itx_trixie_vendor_6.1.172_minimal.img.xz",
+        "https://dl.armbian.com/rock-5-itx/Trixie_current_minimal": "https://armbian.chi.auroradev.org/dl/rock-5-itx/archive/Armbian_26.11.3_Rock-5-itx_trixie_current_6.18.65_minimal.img.xz",
+        "https://dl.armbian.com/rock-5-itx/Resolute_vendor_minimal": "https://armbian.lv.auroradev.org/dl/rock-5-itx/archive/Armbian_26.11.3_Rock-5-itx_resolute_vendor_6.1.172_minimal.img.xz",
+        "https://dl.armbian.com/rock-5-itx/Trixie_vendor_minimal-omv": "https://armbian.chi.auroradev.org/dl/rock-5-itx/Trixie_vendor_minimal-omv",
+        "https://dl.armbian.com/rock-5-itx/Bookworm_vendor_minimal-omv": "https://armbian.lv.auroradev.org/dl/rock-5-itx/Bookworm_vendor_minimal-omv",
+        "https://dl.armbian.com/rock-5-itx/Trixie_vendor_server": "https://armbian.chi.auroradev.org/dl/rock-5-itx/Trixie_vendor_server"
+    },
+    "sha": {
+        "https://dl.armbian.com/rock-5-itx/Trixie_vendor_minimal.sha": "145164a780570e000c026f7e7aef17243530e4dca365d1fafe30f68cdd71b1b8 Armbian_26.11.3_Rock-5-itx_trixie_vendor_6.1.172_minimal.img.xz\n"
+    },
+    "archive_listing": [
+        "Armbian_26.11.3_Rock-5-itx_forky_edge_7.3.6_hyprland-crypt_desktop.img.xz",
+        "Armbian_26.11.3_Rock-5-itx_resolute_current_6.18.65_gnome_desktop.img.xz",
+        "Armbian_26.11.3_Rock-5-itx_resolute_current_6.18.65_kde-plasma_desktop.img.xz",
+        "Armbian_26.11.3_Rock-5-itx_resolute_current_6.18.65_minimal.img.xz",
+        "Armbian_26.11.3_Rock-5-itx_resolute_vendor_6.1.172_gnome_desktop.img.xz",
+        "Armbian_26.11.3_Rock-5-itx_resolute_vendor_6.1.172_kde-plasma_desktop.img.xz",
+        "Armbian_26.11.3_Rock-5-itx_resolute_vendor_6.1.172_minimal.img.xz",
+        "Armbian_26.11.3_Rock-5-itx_trixie_current_6.18.65_minimal.img.xz",
+        "Armbian_26.11.3_Rock-5-itx_trixie_vendor_6.1.172_minimal.img.xz",
+        "Armbian_25.11.1_Rock-5-itx_bookworm_vendor_6.1.115-omv_minimal.img.xz"
+    ]
+}

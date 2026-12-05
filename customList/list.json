@@ -6,7 +6,7 @@
     },
     {
         "uuid": "c1fcf90fc85a450e85d1ae35628dece3",
-        "name": "Armbian OMV (Time Capsule)",
+        "name": "Armbian OMV 7 preinstalled (Bookworm, Time Capsule)",
         "url": "https://raw.githubusercontent.com/nyecov/roobi-config-anyOS/main/customList/Armbian_Rock-5-itx_OMV_Archive.json"
     }
 ]
